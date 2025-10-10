@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Library</h1>
+    </div>
+    <dialog id="dialog">
+        <form>
+            <div class="book-name">
+                <label for="name-label">Book Title: </label>
+                <input type="text" id="name-label" name="name-label" required>
+            </div>
+            <div class="book-author">
+                <label for="author-label">Author: </label>
+                <input type="text" id="author-label" name="author-label" required>
+            </div>
+            <div class="book-page">
+                <label for="pages-label">No of pages: </label>
+                <input type="number" id="pages-label" name="pages-label" required>
+            </div>
+            <div class="book-read">
+                <fieldset>
+                    <legend>Have you read the book?</legend>
+                    <div>
+                        <label for="yes">Yes</label>
+                        <input required type="radio" name="read" value='yes' id="yes">
+                    </div>
+                    <div>
+                        <label for="no">No</label>
+                        <input type="radio" name="read" value='no' id="no">
+                    </div>
+                </fieldset>
+            </div>
+            <div class="buttons">
+                <button id='cancel' type="button" value="default" formnovalidate>Cancel</button>
+                <button id="submit" type="submit" class="confirm" formmethod="dialog" value="default">Confirm</button>
+
+            </div>
+
+        </form>
+    </dialog>
+    <div class="books">
+        <div class="card dummy">
+            <div class="name"></div>
+            <div class="author"></div>
+            <div class="pages">No of pages: <span class="no"></span></div>
+            <div class="read"></div>
+            <input type="hidden" class="uuid">
+            <div class="remove" id="remove-button">Remove Book</div>
+            <div class="read-status" id="read-status-button"></div>
+        </div>
+        <div class="card add-button">
+            <button class="add-new-book">Add New Book</button>
+        </div>
+    </div>
+</body>
+</html>
