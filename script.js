@@ -1,12 +1,14 @@
 const myLibrary = [];
 let count = 0;
 
-function Book(name, author, pages, read) {
-    this.name = name;
-    this.author = author;
-    this.pages = pages;
-    this.read = read ? 'Read' : "Not read yet!";
-    this.readStatus = read ? 'Mark unread' : 'Mark as read';
+class Book {
+    constructor (name, author, pages, read) {
+        this.name = name;
+        this.author = author;
+        this.pages = pages;
+        this.read = read ? 'Read' : "Not read yet!";
+        this.readStatus = read ? 'Mark unread' : 'Mark as read';
+    }
 }
 
 function addBookToLibrary() {
