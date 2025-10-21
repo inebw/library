@@ -1,3 +1,5 @@
+import "./styles.css";
+
 const myLibrary = [];
 let count = 0;
 
